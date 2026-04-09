@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix"
   },
-  "keywords": ["ocis", "onlyoffice", "euro-office", "wopi", "docker"],
+  "keywords": ["ocis", "euro_office", "wopi", "docker"],
   "author": "euro_Office",
   "license": "AGPL-3.0",
   "dependencies": {

@@ -244,7 +244,7 @@ This project is licensed under the AGPL-3.0 License. See LICENSE file for detail
 
 - [eurooffice-nextcloud](https://codeberg.org/euro_Office/eurooffice-nextcloud) - Nextcloud integration
 - [OCIS](https://github.com/owncloud/ocis) - ownCloud Infinite Scale
-- [ONLYOFFICE Document Server](https://github.com/ONLYOFFICE/DocumentServer) - Document editor
+- [euro_Office Document Server](https://codeberg.org/euro_Office/DocumentServer) - Document editor
 
 ---
 
